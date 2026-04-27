@@ -18,6 +18,48 @@ source .venv/bin/activate
 python mcp_server.py
 ```
 
+Useful modes:
+
+```bash
+# Local stdio mode (good for local MCP clients)
+python mcp_server.py --transport stdio
+
+# HTTP mode for remote MCP clients / ChatGPT custom connector setup
+python mcp_server.py --transport streamable-http --host 0.0.0.0 --port 8000
+```
+
+The default Streamable HTTP endpoint is:
+
+```text
+http://localhost:8000/mcp
+```
+
+### Connect to ChatGPT
+
+ChatGPT custom connectors use **remote MCP servers**. A plain local `localhost` server is **not enough** for ChatGPT to connect directly.
+
+Typical flow:
+
+1. Start the server in HTTP mode:
+
+   ```bash
+   source .venv/bin/activate
+   python mcp_server.py --transport streamable-http --host 0.0.0.0 --port 8000
+   ```
+
+2. Expose it with a public HTTPS URL using your preferred tunnel or deployment platform.
+   Example tunnel target:
+
+   ```text
+   https://your-public-url.example/mcp
+   ```
+
+3. In ChatGPT, open `Settings -> Connectors -> Advanced -> Developer mode` and enable developer mode if needed.
+
+4. Add a custom connector / MCP server and paste the public HTTPS MCP URL.
+
+5. Authenticate if your deployment requires it, then test the tools from Chat or Deep Research.
+
 ### Run demo evaluation + plots
 
 ```bash

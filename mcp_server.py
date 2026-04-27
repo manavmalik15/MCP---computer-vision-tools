@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import base64
 import io
 from typing import Any, Literal
@@ -103,5 +104,39 @@ def anomaly_vs_reference(image_png_base64: str, reference_png_base64: str) -> di
     return anomaly_score_against_reference(rgb, ref)
 
 
+def _parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Run the Vision Tool Registry MCP server.")
+    parser.add_argument(
+        "--transport",
+        choices=["stdio", "sse", "streamable-http"],
+        default="stdio",
+        help="Transport to expose. Use streamable-http for remote ChatGPT/OpenAI connections.",
+    )
+    parser.add_argument(
+        "--host",
+        default=None,
+        help="HTTP host override for sse/streamable-http transports.",
+    )
+    parser.add_argument(
+        "--port",
+        type=int,
+        default=None,
+        help="HTTP port override for sse/streamable-http transports.",
+    )
+    parser.add_argument(
+        "--mount-path",
+        default=None,
+        help="Optional SSE mount path override.",
+    )
+    return parser.parse_args()
+
+
 if __name__ == "__main__":
-    mcp.run()
+    args = _parse_args()
+
+    if args.host is not None:
+        mcp.settings.host = args.host
+    if args.port is not None:
+        mcp.settings.port = args.port
+
+    mcp.run(args.transport, mount_path=args.mount_path)
