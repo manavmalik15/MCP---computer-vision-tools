@@ -1,0 +1,11 @@
+mcp[cli]
+openai
+python-dotenv
+numpy
+pillow
+opencv-python
+scikit-image
+matplotlib
+tqdm
+datasets
+rapidfuzz

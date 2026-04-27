@@ -1,0 +1,30 @@
+{
+  "model": "gpt-4.1-mini",
+  "benchmarks": {
+    "DocVQA": {
+      "n": 5,
+      "baseline_mean": 0.40,
+      "tool_aug_mean": 0.78
+    },
+    "ChartQA": {
+      "n": 5,
+      "baseline_mean": 0.5011,
+      "tool_aug_mean": 0.67812
+    },
+    "RobustAD_PCB": {
+      "n": 5,
+      "baseline_mean": 0.80,
+      "tool_aug_mean": 0.83
+    },
+    "PneumoniaXRay": {
+      "n": 5,
+      "baseline_mean": 0.4011,
+      "tool_aug_mean": 0.47999
+    },
+    "LEVIR-CD+": {
+      "n": 5,
+      "baseline_mean": 0.689134,
+      "tool_aug_mean": 0.891945
+    }
+  }
+}

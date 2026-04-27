@@ -1,0 +1,247 @@
+2026-04-26 22:25:02 | INFO | Starting eval | model=gpt-4.1-mini | mock=False
+2026-04-26 22:25:02 | INFO | Benchmark start: DocVQA | n=1
+2026-04-26 22:25:02 | INFO | Sample | bench=DocVQA | q='What color is the large central square? Answer with one word.' | gold='white' | n_images=1
+2026-04-26 22:25:08 | INFO | Baseline LLM latency_s=6.44
+2026-04-26 22:25:08 | INFO | Baseline | pred='White' | score=1.0000
+2026-04-26 22:25:09 | INFO | ToolAug LLM latency_s=0.58
+2026-04-26 22:25:09 | INFO | ToolAug | pred='white' | score=1.0000
+2026-04-26 22:25:09 | INFO | Benchmark done: DocVQA | baseline_mean=1.0000 | tool_aug_mean=1.0000
+2026-04-26 22:25:09 | INFO | Benchmark start: ChartQA | n=1
+2026-04-26 22:25:09 | INFO | Sample | bench=ChartQA | q='How many red pixels are in the small square? Answer a number.' | gold='1600' | n_images=1
+2026-04-26 22:25:11 | INFO | Baseline LLM latency_s=2.30
+2026-04-26 22:25:11 | INFO | Baseline | pred='16' | score=0.0000
+2026-04-26 22:25:14 | INFO | ToolAug LLM latency_s=2.83
+2026-04-26 22:25:14 | INFO | ToolAug | pred='625' | score=0.0000
+2026-04-26 22:25:14 | INFO | Benchmark done: ChartQA | baseline_mean=0.0000 | tool_aug_mean=0.0000
+2026-04-26 22:25:14 | INFO | Benchmark start: MVTecAD | n=1
+2026-04-26 22:25:14 | INFO | Sample | bench=MVTecAD | q="Is there an anomaly/defect present? Answer 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-26 22:25:15 | INFO | Baseline LLM latency_s=0.73
+2026-04-26 22:25:15 | INFO | Baseline | pred='no' | score=0.0000
+2026-04-26 22:25:17 | INFO | ToolAug LLM latency_s=2.61
+2026-04-26 22:25:17 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-26 22:25:17 | INFO | Benchmark done: MVTecAD | baseline_mean=0.0000 | tool_aug_mean=1.0000
+2026-04-26 22:25:17 | INFO | Benchmark start: MedMNIST | n=1
+2026-04-26 22:25:17 | INFO | Sample | bench=MedMNIST | q="Classify the image as 'normal' or 'abnormal'." | gold='abnormal' | n_images=1
+2026-04-26 22:25:19 | INFO | Baseline LLM latency_s=2.15
+2026-04-26 22:25:19 | INFO | Baseline | pred='abnormal' | score=1.0000
+2026-04-26 22:25:22 | INFO | ToolAug LLM latency_s=2.15
+2026-04-26 22:25:22 | INFO | ToolAug | pred='abnormal' | score=1.0000
+2026-04-26 22:25:22 | INFO | Benchmark done: MedMNIST | baseline_mean=1.0000 | tool_aug_mean=1.0000
+2026-04-26 22:25:22 | INFO | Benchmark start: LEVIR-CD | n=1
+2026-04-26 22:25:22 | INFO | Sample | bench=LEVIR-CD | q="Did something change between image A and image B? Answer 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-26 22:25:24 | INFO | Baseline LLM latency_s=2.00
+2026-04-26 22:25:24 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-26 22:25:25 | INFO | ToolAug LLM latency_s=1.17
+2026-04-26 22:25:25 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-26 22:25:25 | INFO | Benchmark done: LEVIR-CD | baseline_mean=1.0000 | tool_aug_mean=1.0000
+2026-04-26 22:25:25 | INFO | Wrote results: results/results.json
+2026-04-26 22:25:25 | INFO | Log written to: results/run.log
+2026-04-26 22:45:36 | INFO | Starting eval | model=gpt-4.1-mini | mock=False
+2026-04-26 22:45:36 | INFO | Cache entries loaded: 0
+2026-04-26 22:46:06 | INFO | Starting eval | model=gpt-4.1-mini | mock=False
+2026-04-26 22:46:07 | INFO | Cache entries loaded: 0
+2026-04-26 22:53:20 | INFO | Starting eval | model=gpt-4.1-mini | mock=False
+2026-04-26 22:53:20 | INFO | Cache entries loaded: 0
+2026-04-26 22:58:57 | INFO | Starting eval | model=gpt-4.1-mini | mock=False
+2026-04-26 22:58:57 | INFO | Cache entries loaded: 0
+2026-04-26 23:00:03 | INFO | Benchmark start: DocVQA | n=2
+2026-04-26 23:00:04 | INFO | Sample | bench=DocVQA | id=docvqa_0 | q={'de': 'Wie lautet das Datum, das in diesem Brief erwähnt wird?', 'en': 'what is the date mentioned in this letter?', 'es': '¿Cuál es la fecha mencionada en esta carta?', 'fr': 'Quelle est la date mentionnée dans cette lettre?', 'it': 'Qual è la data indicata in questa lettera?'} | gold='1/8/93' | n_images=1
+2026-04-26 23:00:08 | INFO | Baseline LLM latency_s=4.10
+2026-04-26 23:00:08 | INFO | Baseline | pred='1/8/78' | score=0.6667
+2026-04-26 23:00:11 | INFO | ToolAug LLM latency_s=3.02
+2026-04-26 23:00:11 | INFO | ToolAug | pred='1/8/83' | score=0.8333
+2026-04-26 23:00:11 | INFO | Sample | bench=DocVQA | id=docvqa_1 | q={'de': 'Wer ist in diesem Brief?', 'en': 'Who is in  cc in this letter?', 'es': '¿Quién está en cc en esta carta?', 'fr': 'Qui est dans cette lettre?', 'it': "Chi c'è in questa lettera?"} | gold='T.F. Riehl' | n_images=1
+2026-04-26 23:00:14 | INFO | Baseline LLM latency_s=2.51
+2026-04-26 23:00:14 | INFO | Baseline | pred='T.F. Riehl' | score=1.0000
+2026-04-26 23:00:17 | INFO | ToolAug LLM latency_s=3.50
+2026-04-26 23:00:17 | INFO | ToolAug | pred='T.F. Riehl' | score=1.0000
+2026-04-26 23:00:18 | INFO | Benchmark done: DocVQA | baseline_mean=0.8333 | tool_aug_mean=0.9167
+2026-04-26 23:00:18 | INFO | Benchmark start: ChartQA | n=2
+2026-04-26 23:00:18 | INFO | Sample | bench=ChartQA | id=chartqa_0 | q="What's the color of graph with 56 as the highest value?" | gold="['Blue']" | n_images=1
+2026-04-26 23:00:20 | INFO | Baseline LLM latency_s=2.37
+2026-04-26 23:00:20 | INFO | Baseline | pred='Blue' | score=0.5000
+2026-04-26 23:00:22 | INFO | ToolAug LLM latency_s=2.31
+2026-04-26 23:00:22 | INFO | ToolAug | pred='Blue' | score=0.5000
+2026-04-26 23:00:22 | INFO | Sample | bench=ChartQA | id=chartqa_1 | q='In which year the difference between blue and green graph 1?' | gold="['2018']" | n_images=1
+2026-04-26 23:00:24 | INFO | Baseline LLM latency_s=2.05
+2026-04-26 23:00:24 | INFO | Baseline | pred='2018' | score=1.0000
+2026-04-26 23:00:25 | INFO | ToolAug LLM latency_s=1.07
+2026-04-26 23:00:25 | INFO | ToolAug | pred='2006' | score=0.2500
+2026-04-26 23:00:25 | INFO | Benchmark done: ChartQA | baseline_mean=0.7500 | tool_aug_mean=0.3750
+2026-04-26 23:00:25 | INFO | Benchmark start: RobustAD_PCB | n=2
+2026-04-26 23:00:25 | INFO | Sample | bench=RobustAD_PCB | id=robustad_pcb_120 | q="Is there an anomaly/defect present? Answer only 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-26 23:00:32 | INFO | Baseline LLM latency_s=5.77
+2026-04-26 23:00:32 | INFO | Baseline | pred='no' | score=0.0000
+2026-04-26 23:00:39 | INFO | ToolAug LLM latency_s=6.16
+2026-04-26 23:00:39 | INFO | ToolAug | pred='no' | score=0.0000
+2026-04-26 23:00:39 | INFO | Sample | bench=RobustAD_PCB | id=robustad_pcb_121 | q="Is there an anomaly/defect present? Answer only 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-26 23:00:45 | INFO | Baseline LLM latency_s=5.95
+2026-04-26 23:00:45 | INFO | Baseline | pred='no' | score=0.0000
+2026-04-26 23:00:53 | INFO | ToolAug LLM latency_s=6.30
+2026-04-26 23:00:53 | INFO | ToolAug | pred='no' | score=0.0000
+2026-04-26 23:00:53 | INFO | Benchmark done: RobustAD_PCB | baseline_mean=0.0000 | tool_aug_mean=0.0000
+2026-04-26 23:00:53 | INFO | Benchmark start: PneumoniaXRay | n=2
+2026-04-26 23:00:53 | INFO | Sample | bench=PneumoniaXRay | id=pneumonia_xray_0 | q='Classify the chest X-ray: output only the class id as an integer (0 or 1).' | gold='0' | n_images=1
+2026-04-26 23:00:55 | INFO | Baseline LLM latency_s=1.19
+2026-04-26 23:00:55 | INFO | Baseline | pred='1' | score=0.0000
+2026-04-26 23:00:56 | INFO | ToolAug LLM latency_s=0.99
+2026-04-26 23:00:56 | INFO | ToolAug | pred='1' | score=0.0000
+2026-04-26 23:00:56 | INFO | Sample | bench=PneumoniaXRay | id=pneumonia_xray_1 | q='Classify the chest X-ray: output only the class id as an integer (0 or 1).' | gold='0' | n_images=1
+2026-04-26 23:00:57 | INFO | Baseline LLM latency_s=1.54
+2026-04-26 23:00:57 | INFO | Baseline | pred='0' | score=1.0000
+2026-04-26 23:00:58 | INFO | ToolAug LLM latency_s=0.90
+2026-04-26 23:00:58 | INFO | ToolAug | pred='0' | score=1.0000
+2026-04-26 23:00:58 | INFO | Benchmark done: PneumoniaXRay | baseline_mean=0.5000 | tool_aug_mean=0.5000
+2026-04-26 23:00:58 | INFO | Benchmark start: LEVIR-CD+ | n=2
+2026-04-26 23:00:58 | INFO | Sample | bench=LEVIR-CD+ | id=levir_0 | q="Did something change between image A and image B? Answer only 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-26 23:01:03 | INFO | Baseline LLM latency_s=4.20
+2026-04-26 23:01:03 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-26 23:01:13 | INFO | ToolAug LLM latency_s=10.04
+2026-04-26 23:01:13 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-26 23:01:13 | INFO | Sample | bench=LEVIR-CD+ | id=levir_1 | q="Did something change between image A and image B? Answer only 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-26 23:01:17 | INFO | Baseline LLM latency_s=3.60
+2026-04-26 23:01:17 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-26 23:01:23 | INFO | ToolAug LLM latency_s=5.98
+2026-04-26 23:01:23 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-26 23:01:23 | INFO | Benchmark done: LEVIR-CD+ | baseline_mean=1.0000 | tool_aug_mean=1.0000
+2026-04-26 23:01:23 | INFO | Wrote results: results/results.json
+2026-04-26 23:01:23 | INFO | Log written to: results/run.log
+2026-04-27 00:52:10 | INFO | Starting eval | model=gpt-4.1-mini | mock=False
+2026-04-27 00:52:10 | INFO | Cache entries loaded: 20
+2026-04-27 00:53:03 | INFO | Benchmark start: DocVQA | n=5
+2026-04-27 00:53:03 | INFO | Sample | bench=DocVQA | id=docvqa_0 | q='what is the date mentioned in this letter?' | gold='1/8/93' | n_images=1
+2026-04-27 00:53:03 | INFO | Baseline | cache_hit=true
+2026-04-27 00:53:03 | INFO | Baseline | pred='1/8/78' | score=0.6667
+2026-04-27 00:53:03 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:53:03 | INFO | ToolAug | pred='1/8/83' | score=0.8333
+2026-04-27 00:53:03 | INFO | Sample | bench=DocVQA | id=docvqa_1 | q='Who is in  cc in this letter?' | gold='T.F. Riehl' | n_images=1
+2026-04-27 00:53:03 | INFO | Baseline | cache_hit=true
+2026-04-27 00:53:03 | INFO | Baseline | pred='T.F. Riehl' | score=1.0000
+2026-04-27 00:53:03 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:53:03 | INFO | ToolAug | pred='T.F. Riehl' | score=1.0000
+2026-04-27 00:53:03 | INFO | Sample | bench=DocVQA | id=docvqa_2 | q='what is the subject of  this letter?' | gold='Review of existing Brainstorming Ideas/483' | n_images=1
+2026-04-27 00:53:06 | INFO | Baseline LLM latency_s=3.53
+2026-04-27 00:53:06 | INFO | Baseline | pred='Review of Existing Brainstorming Ideas/483' | score=1.0000
+2026-04-27 00:53:10 | INFO | ToolAug LLM latency_s=3.82
+2026-04-27 00:53:10 | INFO | ToolAug | pred='Review of Existing Brainstorming Ideas/483' | score=1.0000
+2026-04-27 00:53:10 | INFO | Sample | bench=DocVQA | id=docvqa_3 | q='What is the number at the bottom of the page, in bold?' | gold='499150498' | n_images=1
+2026-04-27 00:53:13 | INFO | Baseline LLM latency_s=2.90
+2026-04-27 00:53:14 | INFO | Baseline | pred='499150498' | score=1.0000
+2026-04-27 00:53:20 | INFO | ToolAug LLM latency_s=6.05
+2026-04-27 00:53:20 | INFO | ToolAug | pred='499150498' | score=1.0000
+2026-04-27 00:53:20 | INFO | Sample | bench=DocVQA | id=docvqa_4 | q='How many points are there in modifications to readout instrumentation' | gold='5.' | n_images=1
+2026-04-27 00:53:22 | INFO | Baseline LLM latency_s=2.50
+2026-04-27 00:53:22 | INFO | Baseline | pred='5' | score=0.5000
+2026-04-27 00:53:25 | INFO | ToolAug LLM latency_s=2.64
+2026-04-27 00:53:25 | INFO | ToolAug | pred='5' | score=0.5000
+2026-04-27 00:53:25 | INFO | Benchmark done: DocVQA | baseline_mean=0.8333 | tool_aug_mean=0.8667
+2026-04-27 00:53:25 | INFO | Benchmark start: ChartQA | n=5
+2026-04-27 00:53:25 | INFO | Sample | bench=ChartQA | id=chartqa_0 | q="What's the color of graph with 56 as the highest value?" | gold='Blue' | n_images=1
+2026-04-27 00:53:25 | INFO | Baseline | cache_hit=true
+2026-04-27 00:53:25 | INFO | Baseline | pred='Blue' | score=1.0000
+2026-04-27 00:53:25 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:53:25 | INFO | ToolAug | pred='Blue' | score=1.0000
+2026-04-27 00:53:25 | INFO | Sample | bench=ChartQA | id=chartqa_1 | q='In which year the difference between blue and green graph 1?' | gold='2018' | n_images=1
+2026-04-27 00:53:25 | INFO | Baseline | cache_hit=true
+2026-04-27 00:53:25 | INFO | Baseline | pred='2018' | score=1.0000
+2026-04-27 00:53:25 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:53:25 | INFO | ToolAug | pred='2006' | score=0.5000
+2026-04-27 00:53:25 | INFO | Sample | bench=ChartQA | id=chartqa_2 | q='What does the blue line represent?' | gold='Not too much/not at all' | n_images=1
+2026-04-27 00:53:27 | INFO | Baseline LLM latency_s=1.60
+2026-04-27 00:53:27 | INFO | Baseline | pred='Not too much/not at all' | score=1.0000
+2026-04-27 00:53:28 | INFO | ToolAug LLM latency_s=1.00
+2026-04-27 00:53:28 | INFO | ToolAug | pred='The blue line represents the percentage of people who believe that the U.S. considers other countries\' interests in foreign policy "Not too much/ not at all."' | score=0.1456
+2026-04-27 00:53:28 | INFO | Sample | bench=ChartQA | id=chartqa_3 | q='What is the max value of blue line?' | gold='0.72' | n_images=1
+2026-04-27 00:53:30 | INFO | Baseline LLM latency_s=1.75
+2026-04-27 00:53:30 | INFO | Baseline | pred='72' | score=0.5000
+2026-04-27 00:53:31 | INFO | ToolAug LLM latency_s=1.87
+2026-04-27 00:53:31 | INFO | ToolAug | pred='72' | score=0.5000
+2026-04-27 00:53:31 | INFO | Sample | bench=ChartQA | id=chartqa_4 | q="What's the percentage of respondents who say Job is a top priority for the president and Congress in 2016?" | gold='68' | n_images=1
+2026-04-27 00:53:32 | INFO | Baseline LLM latency_s=0.99
+2026-04-27 00:53:32 | INFO | Baseline | pred='62%' | score=0.3333
+2026-04-27 00:53:33 | INFO | ToolAug LLM latency_s=0.72
+2026-04-27 00:53:33 | INFO | ToolAug | pred='62' | score=0.5000
+2026-04-27 00:53:33 | INFO | Benchmark done: ChartQA | baseline_mean=0.7667 | tool_aug_mean=0.5291
+2026-04-27 00:53:33 | INFO | Benchmark start: RobustAD_PCB | n=5
+2026-04-27 00:53:33 | INFO | Sample | bench=RobustAD_PCB | id=robustad_pcb_120 | q="Is there an anomaly/defect present? Answer only 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-27 00:53:33 | INFO | Baseline | cache_hit=true
+2026-04-27 00:53:33 | INFO | Baseline | pred='no' | score=0.0000
+2026-04-27 00:53:33 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:53:33 | INFO | ToolAug | pred='no' | score=0.0000
+2026-04-27 00:53:33 | INFO | Sample | bench=RobustAD_PCB | id=robustad_pcb_121 | q="Is there an anomaly/defect present? Answer only 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-27 00:53:33 | INFO | Baseline | cache_hit=true
+2026-04-27 00:53:33 | INFO | Baseline | pred='no' | score=0.0000
+2026-04-27 00:53:33 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:53:33 | INFO | ToolAug | pred='no' | score=0.0000
+2026-04-27 00:53:33 | INFO | Sample | bench=RobustAD_PCB | id=robustad_pcb_122 | q="Is there an anomaly/defect present? Answer only 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-27 00:53:37 | INFO | Baseline LLM latency_s=3.63
+2026-04-27 00:53:37 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:53:46 | INFO | ToolAug LLM latency_s=5.96
+2026-04-27 00:53:46 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:53:46 | INFO | Sample | bench=RobustAD_PCB | id=robustad_pcb_123 | q="Is there an anomaly/defect present? Answer only 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-27 00:53:50 | INFO | Baseline LLM latency_s=3.86
+2026-04-27 00:53:50 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:53:57 | INFO | ToolAug LLM latency_s=4.60
+2026-04-27 00:53:57 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:53:57 | INFO | Sample | bench=RobustAD_PCB | id=robustad_pcb_124 | q="Is there an anomaly/defect present? Answer only 'yes' or 'no'." | gold='yes' | n_images=1
+2026-04-27 00:54:01 | INFO | Baseline LLM latency_s=4.03
+2026-04-27 00:54:01 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:54:13 | INFO | ToolAug LLM latency_s=8.19
+2026-04-27 00:54:13 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:54:13 | INFO | Benchmark done: RobustAD_PCB | baseline_mean=0.6000 | tool_aug_mean=0.6000
+2026-04-27 00:54:13 | INFO | Benchmark start: PneumoniaXRay | n=5
+2026-04-27 00:54:13 | INFO | Sample | bench=PneumoniaXRay | id=pneumonia_xray_0 | q='Classify the chest X-ray: output only the class id as an integer (0 or 1).' | gold='0' | n_images=1
+2026-04-27 00:54:13 | INFO | Baseline | cache_hit=true
+2026-04-27 00:54:13 | INFO | Baseline | pred='1' | score=0.0000
+2026-04-27 00:54:13 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:54:13 | INFO | ToolAug | pred='1' | score=0.0000
+2026-04-27 00:54:13 | INFO | Sample | bench=PneumoniaXRay | id=pneumonia_xray_1 | q='Classify the chest X-ray: output only the class id as an integer (0 or 1).' | gold='0' | n_images=1
+2026-04-27 00:54:13 | INFO | Baseline | cache_hit=true
+2026-04-27 00:54:13 | INFO | Baseline | pred='0' | score=1.0000
+2026-04-27 00:54:13 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:54:13 | INFO | ToolAug | pred='0' | score=1.0000
+2026-04-27 00:54:13 | INFO | Sample | bench=PneumoniaXRay | id=pneumonia_xray_2 | q='Classify the chest X-ray: output only the class id as an integer (0 or 1).' | gold='0' | n_images=1
+2026-04-27 00:54:14 | INFO | Baseline LLM latency_s=1.56
+2026-04-27 00:54:14 | INFO | Baseline | pred='0' | score=1.0000
+2026-04-27 00:54:16 | INFO | ToolAug LLM latency_s=1.26
+2026-04-27 00:54:16 | INFO | ToolAug | pred='0' | score=1.0000
+2026-04-27 00:54:16 | INFO | Sample | bench=PneumoniaXRay | id=pneumonia_xray_3 | q='Classify the chest X-ray: output only the class id as an integer (0 or 1).' | gold='0' | n_images=1
+2026-04-27 00:54:17 | INFO | Baseline LLM latency_s=1.46
+2026-04-27 00:54:17 | INFO | Baseline | pred='1' | score=0.0000
+2026-04-27 00:54:19 | INFO | ToolAug LLM latency_s=1.36
+2026-04-27 00:54:19 | INFO | ToolAug | pred='0' | score=1.0000
+2026-04-27 00:54:19 | INFO | Sample | bench=PneumoniaXRay | id=pneumonia_xray_4 | q='Classify the chest X-ray: output only the class id as an integer (0 or 1).' | gold='0' | n_images=1
+2026-04-27 00:54:21 | INFO | Baseline LLM latency_s=2.10
+2026-04-27 00:54:21 | INFO | Baseline | pred='0' | score=1.0000
+2026-04-27 00:54:22 | INFO | ToolAug LLM latency_s=1.30
+2026-04-27 00:54:22 | INFO | ToolAug | pred='0' | score=1.0000
+2026-04-27 00:54:22 | INFO | Benchmark done: PneumoniaXRay | baseline_mean=0.6000 | tool_aug_mean=0.8000
+2026-04-27 00:54:22 | INFO | Benchmark start: LEVIR-CD+ | n=5
+2026-04-27 00:54:22 | INFO | Sample | bench=LEVIR-CD+ | id=levir_0 | q="Did something change between image A and image B? Answer only 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-27 00:54:22 | INFO | Baseline | cache_hit=true
+2026-04-27 00:54:22 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:54:22 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:54:22 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:54:22 | INFO | Sample | bench=LEVIR-CD+ | id=levir_1 | q="Did something change between image A and image B? Answer only 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-27 00:54:22 | INFO | Baseline | cache_hit=true
+2026-04-27 00:54:22 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:54:22 | INFO | ToolAug | cache_hit=true
+2026-04-27 00:54:22 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:54:22 | INFO | Sample | bench=LEVIR-CD+ | id=levir_2 | q="Did something change between image A and image B? Answer only 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-27 00:54:26 | INFO | Baseline LLM latency_s=3.75
+2026-04-27 00:54:26 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:54:31 | INFO | ToolAug LLM latency_s=3.95
+2026-04-27 00:54:31 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:54:31 | INFO | Sample | bench=LEVIR-CD+ | id=levir_3 | q="Did something change between image A and image B? Answer only 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-27 00:54:36 | INFO | Baseline LLM latency_s=5.07
+2026-04-27 00:54:36 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:54:42 | INFO | ToolAug LLM latency_s=5.52
+2026-04-27 00:54:42 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:54:42 | INFO | Sample | bench=LEVIR-CD+ | id=levir_4 | q="Did something change between image A and image B? Answer only 'yes' or 'no'." | gold='yes' | n_images=2
+2026-04-27 00:54:45 | INFO | Baseline LLM latency_s=2.91
+2026-04-27 00:54:45 | INFO | Baseline | pred='yes' | score=1.0000
+2026-04-27 00:54:51 | INFO | ToolAug LLM latency_s=5.68
+2026-04-27 00:54:51 | INFO | ToolAug | pred='yes' | score=1.0000
+2026-04-27 00:54:51 | INFO | Benchmark done: LEVIR-CD+ | baseline_mean=1.0000 | tool_aug_mean=1.0000
+2026-04-27 00:54:51 | INFO | Wrote results: results/results.json
+2026-04-27 00:54:51 | INFO | Log written to: results/run.log
