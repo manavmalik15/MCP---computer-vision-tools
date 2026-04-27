@@ -5,7 +5,6 @@ Thesis: **tool access enhances LLM vision performance on specialized tasks**.
 ### Setup (clean environment)
 
 ```bash
-cd up
 bash scripts/setup_venv.sh
 cp .env.example .env
 ```
